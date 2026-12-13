@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Johansen Chapman — Software, Investigación & Datos</title>
+  <meta name="description" content="Construyo software, analizo datos e investigo. Estudiante de Ingeniería de Sistemas enfocado en desarrollo full stack, proyectos de investigación y análisis de datos." />
+  <meta name="theme-color" content="#101010" />
+  <meta property="og:title" content="Johansen Chapman — Software, Investigación & Datos" />
+  <meta property="og:description" content="Construyo software, analizo datos e investigo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/images/profile-removebg-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Evita el "flash" de contenido antes de que arranquen las animaciones -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ============ LOADER ============ -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader-center">
+      <svg class="loader-logo" viewBox="0 0 48 48" fill="none">
+        <rect class="draw" x="1.5" y="1.5" width="45" height="45" rx="14" />
+        <path class="draw" d="M16 15.5H22V28.5A5.5 5.5 0 0 1 11 28.5" />
+        <path class="draw" d="M38 18A9 9 0 1 0 38 30" />
+      </svg>
+      <p class="loader-text">Un momento<span class="loader-dots">.</span></p>
+    </div>
+    <div class="loader-bottom">
+      <span class="mono">JOHANSEN CHAPMAN — PORTAFOLIO</span>
+      <span class="mono loader-count">000</span>
+    </div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav-bar">
+      <a href="#top" class="logo-block nav-item" aria-label="Inicio">
+        <svg class="logomark" viewBox="0 0 48 48" fill="none">
+          <rect x="1.5" y="1.5" width="45" height="45" rx="14" />
+          <path d="M16 15.5H22V28.5A5.5 5.5 0 0 1 11 28.5" />
+          <path d="M38 18A9 9 0 1 0 38 30" />
+        </svg>
+        <span class="logo-text">
+          <span class="text-logo">Johansen Chapman</span>
+          <span class="text-underlogo">Software · Investigación · Datos</span>
+        </span>
+      </a>
+
+      <nav class="nav-pill nav-item" aria-label="Secciones">
+        <span class="nav-indicator"></span>
+        <a href="#trabajo" class="nav-link" data-section="trabajo">Trabajo</a>
+        <a href="#info" class="nav-link" data-section="info">Info</a>
+        <a href="#contacto" class="nav-link" data-section="contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-right nav-item">
+        <a class="chip" href="https://github.com/Janse-1" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" /></svg></a>
+        <a class="chip" href="https://www.linkedin.com/in/johansen-chapman-3b90ab320/" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" /></svg></a>
+      </div>
+    </div>
+    <div class="scroll-progress"><span></span></div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="section-hero">
+      <div class="hero-glow"></div>
+      <div class="noise"></div>
+
+      <div class="hero-window-wrap">
+        <div class="window-outline hero-window">
+          <div class="glare-top outer"></div>
+          <div class="window-main">
+            <div class="shine"><span class="shine-sm"></span><span class="shine-lg"></span></div>
+            <div class="window-bar">
+              <div class="dots"><i class="dot red"></i><i class="dot yellow"></i><i class="dot green"></i></div>
+              <span class="window-title mono"><span class="typed" data-text="~/johansen/portafolio — zsh"></span><span class="caret"></span></span>
+              <svg class="window-plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10" /></svg>
+            </div>
+            <div class="window-content">
+              <h1 class="text-hero split-chars">
+                Construyo software, analizo datos e <span class="serif">investigo.</span>
+              </h1>
+              <div class="hero-about-grid">
+                <div class="hero-status">
+                  <span class="status-dot"></span>
+                  <span class="mono">Disponible para proyectos & prácticas</span>
+                </div>
+                <p class="text-hero-about split-lines">
+                  Estudiante de Ingeniería de Sistemas. Desarrollo full stack, investigación y análisis de datos.
+                  <span class="muted">Hoy construyendo con Django, Vue y Python.</span>
+                </p>
+              </div>
+            </div>
+            <div class="grain"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-scroll">
+      <div class="divider-line"></div>
+      <a href="#enfoque" class="divider-label">
+        <svg class="icon-scroll" viewBox="0 0 16 16"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5" /></svg>
+        <span>Trabajo seleccionado '26</span>
+      </a>
+    </div>
+
+    <!-- ============ ENFOQUE ============ -->
+    <section class="section section-focus" id="enfoque">
+      <div class="container">
+        <div class="section-head">
+          <div class="overline reveal"><span class="section-dot"></span>Áreas de enfoque</div>
+          <h2 class="text-h2 split-words">Tres formas de resolver <span class="serif">problemas.</span></h2>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card reveal-card">
+            <div class="glare-top"></div>
+            <div class="focus-top">
+              <span class="mono focus-num">01</span>
+              <svg class="focus-icon" viewBox="0 0 64 64" fill="none">
+                <rect class="draw-scroll" x="6" y="10" width="52" height="40" rx="6" />
+                <path class="draw-scroll" d="M6 20h52" />
+                <path class="draw-scroll" d="M24 31l-6 6 6 6M40 31l6 6-6 6M35 29l-6 16" />
+              </svg>
+            </div>
+            <h3>Desarrollo de Software</h3>
+            <p>Aplicaciones web full stack: APIs REST, autenticación, bases de datos e interfaces cuidadas al detalle.</p>
+            <ul class="tags"><li>Django</li><li>DRF</li><li>Vue</li><li>TypeScript</li></ul>
+          </article>
+
+          <article class="focus-card reveal-card">
+            <div class="glare-top"></div>
+            <div class="focus-top">
+              <span class="mono focus-num">02</span>
+              <svg class="focus-icon" viewBox="0 0 64 64" fill="none">
+                <circle class="draw-scroll" cx="27" cy="27" r="17" />
+                <path class="draw-scroll" d="M39.5 39.5 56 56" />
+                <path class="draw-scroll" d="M18 31l6-7 5 5 7-9" />
+              </svg>
+            </div>
+            <h3>Investigación</h3>
+            <p>Algoritmos, inteligencia artificial y complejidad computacional. Experimento, mido y documento con rigor.</p>
+            <ul class="tags"><li>Python</li><li>IA</li><li>Algoritmos</li><li>AIMA</li></ul>
+          </article>
+
+          <article class="focus-card reveal-card">
+            <div class="glare-top"></div>
+            <div class="focus-top">
+              <span class="mono focus-num">03</span>
+              <svg class="focus-icon" viewBox="0 0 64 64" fill="none">
+                <path class="draw-scroll" d="M8 8v48h48" />
+                <path class="draw-scroll" d="M18 46V34M28 46V24M38 46V30M48 46V16" />
+                <path class="draw-scroll" d="M16 26l12-10 10 8 12-12" />
+              </svg>
+            </div>
+            <h3>Análisis de Datos</h3>
+            <p>Limpio, modelo y visualizo datos para convertirlos en hallazgos claros y decisiones informadas.</p>
+            <ul class="tags"><li>Pandas</li><li>SQL</li><li>Matplotlib</li><li>Estadística</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section class="section section-projects" id="trabajo">
+      <div class="container">
+        <div class="section-head">
+          <div class="overline reveal"><span class="section-dot"></span>Proyectos</div>
+          <h2 class="text-h2 split-words">Cosas que he <span class="serif">construido.</span></h2>
+        </div>
+
+        <div class="projects">
+
+          <!-- 01 -->
+          <div class="project-outline" style="--hue: 200">
+            <div class="glare-top outer"></div>
+            <a class="project-card" href="https://github.com/Janse-1" target="_blank" rel="noopener">
+              <div class="glare-top"></div>
+              <div class="project-colour"></div>
+              <div class="project-top">
+                <div class="project-title-row">
+                  <h3 class="project-title">Plataforma de Gestión de Tareas</h3>
+                  <span class="project-arrow"><svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" /></svg></span>
+                </div>
+                <p class="project-desc"><span class="muted">Desarrollo de software, '25</span> — Productividad con autenticación, calendario y una API REST propia.</p>
+                <ul class="tags"><li>Django</li><li>DRF</li><li>Vue</li><li>MySQL</li></ul>
+              </div>
+
+              <div class="thumb">
+                <div class="thumb-bar"><i></i><i></i><i></i><span class="mono">tasks.app/board</span></div>
+                <div class="mock-kanban">
+                  <aside class="mk-side">
+                    <span class="mk-logo"></span>
+                    <span class="sk w70 on"></span><span class="sk w50"></span><span class="sk w60"></span><span class="sk w40"></span>
+                  </aside>
+                  <div class="mk-cols">
+                    <div class="mk-col">
+                      <div class="mk-col-head"><span class="mk-pill c1"></span>Por hacer <b>3</b></div>
+                      <div class="mk-card"><span class="sk w80"></span><span class="sk w50 thin"></span><span class="mk-tag c1">API</span></div>
+                      <div class="mk-card"><span class="sk w60"></span><span class="sk w70 thin"></span><span class="mk-tag c2">UI</span></div>
+                      <div class="mk-card"><span class="sk w70"></span><span class="sk w40 thin"></span></div>
+                    </div>
+                    <div class="mk-col">
+                      <div class="mk-col-head"><span class="mk-pill c2"></span>En progreso <b>2</b></div>
+                      <div class="mk-card hl"><span class="sk w70"></span><span class="sk w60 thin"></span><span class="mk-tag c3">Auth</span></div>
+                      <div class="mk-card"><span class="sk w50"></span><span class="sk w80 thin"></span><span class="mk-tag c1">API</span></div>
+                    </div>
+                    <div class="mk-col">
+                      <div class="mk-col-head"><span class="mk-pill c3"></span>Hecho <b>4</b></div>
+                      <div class="mk-card done"><span class="sk w60"></span><span class="sk w40 thin"></span></div>
+                      <div class="mk-card done"><span class="sk w80"></span><span class="sk w50 thin"></span></div>
+                      <div class="mk-card done"><span class="sk w40"></span><span class="sk w60 thin"></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- 02 -->
+          <div class="project-outline" style="--hue: 265">
+            <div class="glare-top outer"></div>
+            <a class="project-card" href="https://github.com/Janse-1" target="_blank" rel="noopener">
+              <div class="glare-top"></div>
+              <div class="project-colour"></div>
+              <div class="project-top">
+                <div class="project-title-row">
+                  <h3 class="project-title">Estudios de IA & Algoritmos</h3>
+                  <span class="project-arrow"><svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" /></svg></span>
+                </div>
+                <p class="project-desc"><span class="muted">Investigación, '25</span> — Búsqueda informada, complejidad y agentes inteligentes a partir de AIMA.</p>
+                <ul class="tags"><li>Python</li><li>IA</li><li>Algoritmos</li><li>Complejidad</li></ul>
+              </div>
+
+              <div class="thumb">
+                <div class="thumb-bar"><i></i><i></i><i></i><span class="mono">search.ipynb</span></div>
+                <div class="mock-graph">
+                  <svg viewBox="0 0 640 330" class="graph-svg">
+                    <g class="g-edges">
+                      <line x1="70" y1="170" x2="190" y2="80" /><line x1="70" y1="170" x2="190" y2="250" />
+                      <line x1="190" y1="80" x2="320" y2="60" /><line x1="190" y1="80" x2="310" y2="170" />
+                      <line x1="190" y1="250" x2="310" y2="170" /><line x1="190" y1="250" x2="330" y2="280" />
+                      <line x1="320" y1="60" x2="450" y2="110" /><line x1="310" y1="170" x2="450" y2="110" />
+                      <line x1="310" y1="170" x2="460" y2="230" /><line x1="330" y1="280" x2="460" y2="230" />
+                      <line x1="450" y1="110" x2="575" y2="170" /><line x1="460" y1="230" x2="575" y2="170" />
+                    </g>
+                    <path class="g-path" d="M70 170 L190 250 L310 170 L450 110 L575 170" />
+                    <g class="g-nodes">
+                      <circle cx="70" cy="170" r="11" class="start" /><circle cx="190" cy="80" r="8" />
+                      <circle cx="190" cy="250" r="8" class="on" /><circle cx="320" cy="60" r="8" />
+                      <circle cx="310" cy="170" r="8" class="on" /><circle cx="330" cy="280" r="8" />
+                      <circle cx="450" cy="110" r="8" class="on" /><circle cx="460" cy="230" r="8" />
+                      <circle cx="575" cy="170" r="11" class="goal" />
+                    </g>
+                    <text x="52" y="205" class="g-label">inicio</text>
+                    <text x="560" y="205" class="g-label">meta</text>
+                  </svg>
+                  <div class="graph-panel mono">
+                    <span class="gp-k">algoritmo</span><span>A*</span>
+                    <span class="gp-k">f(n)</span><span>g(n) + h(n)</span>
+                    <span class="gp-k">nodos</span><span class="count" data-to="1284">0</span>
+                    <span class="gp-k">costo</span><span class="count" data-to="37">0</span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- 03 -->
+          <div class="project-outline" style="--hue: 150">
+            <div class="glare-top outer"></div>
+            <a class="project-card" href="https://github.com/Janse-1" target="_blank" rel="noopener">
+              <div class="glare-top"></div>
+              <div class="project-colour"></div>
+              <div class="project-top">
+                <div class="project-title-row">
+                  <h3 class="project-title">Análisis Exploratorio de Datos</h3>
+                  <span class="project-arrow"><svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" /></svg></span>
+                </div>
+                <p class="project-desc"><span class="muted">Análisis de datos, '25</span> — De datos crudos a hallazgos visuales y accionables.</p>
+                <ul class="tags"><li>Python</li><li>Pandas</li><li>Matplotlib</li><li>SQL</li></ul>
+              </div>
+
+              <div class="thumb">
+                <div class="thumb-bar"><i></i><i></i><i></i><span class="mono">eda_report.py</span></div>
+                <div class="mock-data">
+                  <div class="md-kpis">
+                    <div class="md-kpi"><span class="mono">registros</span><b class="count" data-to="12480">0</b></div>
+                    <div class="md-kpi"><span class="mono">correlación</span><b>r = 0.87</b></div>
+                    <div class="md-kpi"><span class="mono">nulos</span><b class="count" data-to="0">0</b><em>%</em></div>
+                  </div>
+                  <div class="md-chart">
+                    <svg viewBox="0 0 600 220" preserveAspectRatio="none">
+                      <g class="md-grid"><line x1="0" y1="55" x2="600" y2="55" /><line x1="0" y1="110" x2="600" y2="110" /><line x1="0" y1="165" x2="600" y2="165" /></g>
+                      <g class="md-bars">
+                        <rect x="20" y="120" width="36" height="100" /><rect x="80" y="90" width="36" height="130" />
+                        <rect x="140" y="140" width="36" height="80" /><rect x="200" y="70" width="36" height="150" />
+                        <rect x="260" y="100" width="36" height="120" /><rect x="320" y="50" width="36" height="170" />
+                        <rect x="380" y="80" width="36" height="140" /><rect x="440" y="40" width="36" height="180" />
+                        <rect x="500" y="60" width="36" height="160" /><rect x="560" y="25" width="36" height="195" />
+                      </g>
+                      <path class="md-line" d="M38 140 C 80 110, 110 100, 158 150 S 220 70, 278 105 S 330 50, 398 85 S 470 30, 518 60 S 560 20, 578 18" />
+                    </svg>
+                  </div>
+                  <div class="md-code mono"><span class="k">df</span>.groupby(<span class="s">'region'</span>).agg({<span class="s">'ventas'</span>: <span class="s">'mean'</span>})</div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- 04 -->
+          <div class="project-outline" style="--hue: 28">
+            <div class="glare-top outer"></div>
+            <a class="project-card" href="https://github.com/Janse-1" target="_blank" rel="noopener">
+              <div class="glare-top"></div>
+              <div class="project-colour"></div>
+              <div class="project-top">
+                <div class="project-title-row">
+                  <h3 class="project-title">Sistema de Préstamo de Biblioteca</h3>
+                  <span class="project-arrow"><svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" /></svg></span>
+                </div>
+                <p class="project-desc"><span class="muted">Proyecto académico, '24</span> — Préstamos, usuarios e inventario en un solo lugar.</p>
+                <ul class="tags"><li>Django</li><li>HTML</li><li>CSS</li><li>SQLite</li></ul>
+              </div>
+
+              <div class="thumb">
+                <div class="thumb-bar"><i></i><i></i><i></i><span class="mono">biblioteca/prestamos</span></div>
+                <div class="mock-table">
+                  <div class="mt-head"><span>Libro</span><span>Usuario</span><span>Vence</span><span>Estado</span></div>
+                  <div class="mt-row"><span>Cien años de soledad</span><span>A. Ríos</span><span class="mono">12/03</span><span class="st ok">Disponible</span></div>
+                  <div class="mt-row"><span>Clean Code</span><span>J. Pérez</span><span class="mono">18/03</span><span class="st lend">Prestado</span></div>
+                  <div class="mt-row"><span>Introduction to Algorithms</span><span>M. Gómez</span><span class="mono">02/03</span><span class="st late">Vencido</span></div>
+                  <div class="mt-row"><span>Artificial Intelligence: AIMA</span><span>L. Torres</span><span class="mono">25/03</span><span class="st lend">Prestado</span></div>
+                  <div class="mt-row"><span>El nombre del viento</span><span>C. Díaz</span><span class="mono">—</span><span class="st ok">Disponible</span></div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <section class="marquee" aria-label="Tecnologías">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Python</span><i>✦</i><span class="serif">Django</span><i>✦</i><span>Vue</span><i>✦</i><span class="serif">TypeScript</span><i>✦</i><span>MySQL</span><i>✦</i><span class="serif">Pandas</span><i>✦</i><span>REST APIs</span><i>✦</i><span class="serif">Git</span><i>✦</i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Python</span><i>✦</i><span class="serif">Django</span><i>✦</i><span>Vue</span><i>✦</i><span class="serif">TypeScript</span><i>✦</i><span>MySQL</span><i>✦</i><span class="serif">Pandas</span><i>✦</i><span>REST APIs</span><i>✦</i><span class="serif">Git</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INFO ============ -->
+    <section class="section section-info" id="info">
+      <div class="container">
+        <div class="info-grid">
+          <div class="info-portrait">
+            <div class="window-outline portrait-window">
+              <div class="glare-top outer"></div>
+              <div class="window-main">
+                <div class="window-bar small">
+                  <div class="dots"><i class="dot red"></i><i class="dot yellow"></i><i class="dot green"></i></div>
+                  <span class="window-title mono">johansen.png</span>
+                  <span></span>
+                </div>
+                <div class="portrait-img">
+                  <img src="/assets/images/profile-removebg-preview.png" alt="Retrato de Johansen Chapman" loading="lazy" />
+                </div>
+                <div class="grain"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-body">
+            <div class="overline reveal"><span class="section-dot"></span>Sobre mí</div>
+            <h2 class="text-h2 split-words">Curiosidad técnica con <span class="serif">método.</span></h2>
+            <p class="info-p reveal">
+              Soy Johansen, estudiante de Ingeniería de Sistemas. Me apasiona entender cómo funcionan las cosas
+              y convertir esa curiosidad en software útil: desde aplicaciones full stack con Django REST Framework y Vue,
+              hasta experimentos de inteligencia artificial y análisis de datos.
+            </p>
+            <p class="info-p reveal">
+              Me interesa el punto donde se cruzan la ingeniería, la investigación y el diseño:
+              código limpio, decisiones respaldadas por datos e interfaces que se sienten bien.
+            </p>
+
+            <div class="stats">
+              <div class="stat reveal"><b class="count" data-to="3">0</b><span>áreas de enfoque</span></div>
+              <div class="stat reveal"><b><span class="count" data-to="10">0</span>+</b><span>tecnologías</span></div>
+              <div class="stat reveal"><b><span class="count" data-to="100">0</span>%</b><span>curiosidad</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack">
+          <div class="overline reveal"><span class="section-dot"></span>Stack</div>
+          <div class="stack-grid">
+            <div class="stack-item"><img src="/assets/icons/html5.svg" alt="" /><span>HTML</span></div>
+            <div class="stack-item"><img src="/assets/icons/css.svg" alt="" /><span>CSS</span></div>
+            <div class="stack-item"><img src="/assets/icons/javascript.svg" alt="" /><span>JavaScript</span></div>
+            <div class="stack-item"><span class="glyph">TS</span><span>TypeScript</span></div>
+            <div class="stack-item"><img src="/assets/icons/vuedotjs.svg" alt="" /><span>Vue</span></div>
+            <div class="stack-item"><span class="glyph">Py</span><span>Python</span></div>
+            <div class="stack-item"><img src="/assets/icons/django.svg" alt="" /><span>Django</span></div>
+            <div class="stack-item"><span class="glyph">API</span><span>DRF</span></div>
+            <div class="stack-item"><img src="/assets/icons/mysql.svg" alt="" /><span>MySQL</span></div>
+            <div class="stack-item"><span class="glyph">pd</span><span>Pandas</span></div>
+            <div class="stack-item"><img src="/assets/icons/git.svg" alt="" /><span>Git</span></div>
+            <div class="stack-item"><img src="/assets/icons/github.svg" alt="" /><span>GitHub</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section section-contact" id="contacto">
+      <div class="dot-grid" aria-hidden="true"></div>
+      <div class="container contact-inner">
+        <div class="overline reveal center"><span class="section-dot"></span>Contacto</div>
+        <h2 class="text-contact split-words">¿Tienes una idea? <span class="serif">Hablemos.</span></h2>
+        <p class="contact-sub reveal">Abierto a prácticas, colaboraciones de investigación y proyectos de software o datos.</p>
+        <div class="contact-actions reveal">
+          <button class="btn-primary magnetic" data-email="yourmail@gmail.com" type="button">
+            <span class="btn-label">Copiar email</span>
+            <svg viewBox="0 0 16 16"><rect x="5" y="5" width="8" height="8" rx="2" /><path d="M3 10V4a1 1 0 0 1 1-1h6" /></svg>
+          </button>
+          <a class="btn-ghost magnetic" href="https://www.linkedin.com/in/johansen-chapman-3b90ab320/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn-ghost magnetic" href="https://github.com/Janse-1" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <p class="grid-hint mono">↳ haz clic en la cuadrícula</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <svg class="logomark footer-mark" viewBox="0 0 48 48" fill="none">
+          <rect x="1.5" y="1.5" width="45" height="45" rx="14" />
+          <path d="M16 15.5H22V28.5A5.5 5.5 0 0 1 11 28.5" />
+          <path d="M38 18A9 9 0 1 0 38 30" />
+        </svg>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <span class="footer-over mono">PRINCIPAL</span>
+            <a href="#trabajo">Trabajo</a>
+            <a href="#info">Info</a>
+            <a href="#contacto">Contacto</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-over mono">CONTACTO</span>
+            <a href="https://github.com/Janse-1" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/johansen-chapman-3b90ab320/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="mailto:yourmail@gmail.com">Email ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>
+          <p>© <span class="year">2026</span> Johansen Chapman. Todos los derechos reservados.</p>
+          <p class="muted">Hecho con TypeScript, anime.js y mucho café.</p>
+        </div>
+        <a href="#top" class="back-top mono">Volver arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
