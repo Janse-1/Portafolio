@@ -139,6 +139,20 @@ function projects() {
 
     mockup(outline);
   });
+  // tarjetas de ingeniería y análisis de datos
+  const dataGrid = $('.data-grid');
+  if (dataGrid) {
+    const cards = $$('.reveal-data', dataGrid);
+    utils.set(cards, { opacity: 0, translateY: 60 });
+    animate(cards, {
+      opacity: 1,
+      translateY: 0,
+      duration: 1200,
+      delay: stagger(140),
+      ease: 'outExpo',
+      autoplay: once(dataGrid),
+    });
+  }
 }
 
 /** Micro-animaciones internas de cada mockup, disparadas una vez. */
@@ -271,6 +285,20 @@ function info() {
     scale: [1.08, 1],
     ease: 'linear',
     autoplay: scrub(portrait, 'bottom top', 'top top', 0.2),
+  });
+
+  // trayectoria: experiencia y educación en cascada por columna
+  $$('.timeline-list').forEach((list) => {
+    const items = $$('.timeline-item', list);
+    utils.set(items, { opacity: 0, translateY: 32 });
+    animate(items, {
+      opacity: 1,
+      translateY: 0,
+      duration: 1000,
+      delay: stagger(110),
+      ease: 'outExpo',
+      autoplay: once(list, 'bottom-=10% top'),
+    });
   });
 }
 

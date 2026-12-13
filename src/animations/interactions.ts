@@ -63,7 +63,7 @@ function navIndicator(reduced: boolean) {
 
 /* ---------- brillo que sigue al cursor en tarjetas ---------- */
 function pointerGlare() {
-  $$('.project-card, .focus-card').forEach((card) => {
+  $$('.project-card, .focus-card, .data-card').forEach((card) => {
     card.addEventListener('pointermove', (e) => {
       const r = card.getBoundingClientRect();
       card.style.setProperty('--mx', `${e.clientX - r.left}px`);
