@@ -145,82 +145,85 @@ function projects() {
 function mockup(outline: HTMLElement) {
   const thumb = $('.thumb', outline)!;
 
-  // Kanban: tarjetas que caen en cascada por columnas
-  const kanbanCards = $$('.mk-card', outline);
-  if (kanbanCards.length) {
-    utils.set(kanbanCards, { opacity: 0, translateY: 30, scale: 0.94 });
-    animate(kanbanCards, {
-      opacity: (el: unknown) => ((el as HTMLElement).classList.contains('done') ? 0.55 : 1),
-      translateY: 0,
-      scale: 1,
-      duration: 900,
-      delay: stagger(70, { start: 200 }),
-      ease: 'outBack(1.4)',
-      autoplay: once(thumb, 'bottom-=15% top'),
-    });
-  }
+  // ParLIA: barras de evaluación + módulos en cascada
+  const fills = $$('.mp-fill', outline);
+  if (fills.length) {
+    const mods = $$('.mp-mod', outline);
+    utils.set(fills, { scaleX: 0 });
+    utils.set(mods, { opacity: 0, translateX: 20 });
 
-  // Grafo: aristas, nodos y luego el camino óptimo dibujándose
-  const path = $<SVGPathElement>('.g-path', outline);
-  if (path) {
-    const edges = $$('.g-edges line', outline);
-    const nodes = $$('.g-nodes circle', outline);
-    utils.set(nodes, { scale: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' });
-    utils.set(edges, { opacity: 0 });
-    const [drawPath] = svg.createDrawable(path);
-    utils.set(drawPath, { draw: '0 0' });
-
-    const trigger = once(thumb, 'bottom-=20% top');
-    animate(edges, { opacity: 1, duration: 600, delay: stagger(40), ease: 'outQuad', autoplay: trigger });
-    animate(nodes, {
-      scale: 1,
-      duration: 800,
-      delay: stagger(60, { start: 200 }),
-      ease: 'outElastic(1, .6)',
-      autoplay: once(thumb, 'bottom-=20% top'),
-    });
-    animate(drawPath, {
-      draw: ['0 0', '0 1'],
-      duration: 1800,
-      delay: 900,
-      ease: 'inOutQuart',
-      autoplay: once(thumb, 'bottom-=20% top'),
-    });
-  }
-
-  // Datos: barras creciendo + línea de tendencia
-  const bars = $$('.md-bars rect', outline);
-  if (bars.length) {
-    utils.set(bars, { scaleY: 0 });
-    animate(bars, {
-      scaleY: 1,
-      duration: 1100,
-      delay: stagger(60, { start: 150 }),
+    animate(fills, {
+      scaleX: 1,
+      duration: 1200,
+      delay: stagger(140, { start: 220 }),
       ease: 'outExpo',
       autoplay: once(thumb, 'bottom-=15% top'),
     });
-    const line = $<SVGPathElement>('.md-line', outline)!;
-    const [drawLine] = svg.createDrawable(line);
-    utils.set(drawLine, { draw: '0 0' });
-    animate(drawLine, {
-      draw: ['0 0', '0 1'],
-      duration: 1600,
-      delay: 700,
-      ease: 'inOutQuart',
-      autoplay: once(thumb, 'bottom-=15% top'),
-    });
-  }
-
-  // Tabla: filas en cascada
-  const rows = $$('.mt-row', outline);
-  if (rows.length) {
-    utils.set(rows, { opacity: 0, translateX: -24 });
-    animate(rows, {
+    animate(mods, {
       opacity: 1,
       translateX: 0,
       duration: 900,
-      delay: stagger(80, { start: 200 }),
+      delay: stagger(100, { start: 260 }),
       ease: 'outExpo',
+      autoplay: once(thumb, 'bottom-=15% top'),
+    });
+  }
+
+  // Voxel: cubo 3D LED (nodos con stagger desde el centro + flujo vectorial dibujado)
+  const flows = $$<SVGPathElement>('.vx-flow', outline);
+  if (flows.length) {
+    const leds = $$('.vx-leds circle', outline);
+    const frame = $$('.vx-frame *', outline);
+    utils.set(frame, { opacity: 0 });
+    utils.set(leds, { scale: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' });
+    const drawFlows = svg.createDrawable(flows);
+    utils.set(drawFlows, { draw: '0 0' });
+
+    animate(frame, {
+      opacity: 1,
+      duration: 700,
+      delay: stagger(50),
+      ease: 'outQuad',
+      autoplay: once(thumb, 'bottom-=20% top'),
+    });
+    animate(leds, {
+      scale: 1,
+      duration: 900,
+      delay: stagger(35, { from: 'center', start: 180 }),
+      ease: 'outElastic(1, .6)',
+      autoplay: once(thumb, 'bottom-=20% top'),
+    });
+    animate(drawFlows, {
+      draw: ['0 0', '0 1'],
+      duration: 1700,
+      delay: stagger(160, { start: 550 }),
+      ease: 'inOutQuart',
+      autoplay: once(thumb, 'bottom-=20% top'),
+    });
+  }
+
+  // Cactours: hilo de oferta → contraoferta → acuerdo en cascada
+  const bids = $$('.mc-bid', outline);
+  if (bids.length) {
+    const tour = $('.mc-tour', outline);
+    if (tour) {
+      utils.set(tour, { opacity: 0, translateY: 24 });
+      animate(tour, {
+        opacity: 1,
+        translateY: 0,
+        duration: 950,
+        ease: 'outExpo',
+        autoplay: once(thumb, 'bottom-=15% top'),
+      });
+    }
+    utils.set(bids, { opacity: 0, translateX: 28, scale: 0.96 });
+    animate(bids, {
+      opacity: 1,
+      translateX: 0,
+      scale: 1,
+      duration: 950,
+      delay: stagger(180, { start: 240 }),
+      ease: 'outBack(1.3)',
       autoplay: once(thumb, 'bottom-=15% top'),
     });
   }
